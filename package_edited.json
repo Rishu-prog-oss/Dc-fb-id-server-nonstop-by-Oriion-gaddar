@@ -1,0 +1,21 @@
+{
+  "name": "messenger-247-bot",
+  "version": "1.0.0",
+  "description": "24/7 Persistent Messenger Bot developed by ORIION GADDAR",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "messagix-js": "^0.1.0",
+    "pino-pretty": "^10.3.1",
+    "ws": "^8.16.0"
+  },
+  "resolutions": {
+    "@aspect-build/aspect-rules-js-proto": "npm:empty-npm-package@1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
